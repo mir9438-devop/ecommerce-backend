@@ -1,0 +1,53 @@
+{
+    "api": {
+        "errors": {
+            "TokenExpired": "Session has been expired",
+            "SomethingWentWrong": "Something went wrong",
+            "UnauthorizedRequest": "Unauthorized request",
+            "ContentNotFound": "Content not found",
+            "ApiFailed": "Failed to perform the operation",
+            "UserAlreadyExists": "User already exists",
+            "UserNotFound": "User not found",
+            "InvalidCredentials": "Invalid credentials",
+            "CategoryNotFound": "Category not found",
+            "ParentCategoryNotFound": "Parent category not found",
+            "SubcategoryNotFound": "Subcategory not found",
+            "ProductNotFound": "Product not found",
+            "FileNotFound": "File not found",
+            "ValidationFailed": "Validation Failed"
+        },
+        "msg": {
+            "APISuccess": "Success",
+            "LoginSuccess": "You have logged in successfully",
+            "CreateUserSuccess": "User created successfully",
+            "CreateUserFailed": "Failed to create user",
+            "GetProfileSuccess": "Profile retrieved successfully",
+            "UpdateProfileSuccess": "Profile updated successfully",
+            "DeleteUserSuccess": "User deleted successfully",
+            "CreateCategorySuccess": "Category created successfully",
+            "GetCategoriesSuccess": "Categories retrieved successfully",
+            "UpdateCategorySuccess": "Category updated successfully",
+            "DeleteCategorySuccess": "Category deleted successfully",
+            "CreateSubcategorySuccess": "Subcategory created successfully",
+            "GetSubcategoriesSuccess": "Subcategories retrieved successfully",
+            "UpdateSubcategorySuccess": "Subcategory updated successfully",
+            "DeleteSubcategorySuccess": "Subcategory deleted successfully",
+            "ProductCreated": "Product created successfully",
+            "GetProductsSuccess": "Products retrieved successfully",
+            "GetProductSuccess": "Product retrieved successfully",
+            "UpdateProductSuccess": "Product updated successfully",
+            "DeleteProductSuccess": "Product deleted successfully",
+            "FileFound": "File found"
+        }
+    },
+    "validation": {
+        "name_required": "Name is required",
+        "email_invalid": "Invalid email address",
+        "password_required": "Password is required",
+        "password_length": "Password must be at least 6 characters",
+        "price_required": "Price must be greater than 0",
+        "subcategory_id_int": "Subcategory ID must be an integer",
+        "id_int": "ID must be a valid integer",
+        "field_required": "This field is required"
+    }
+}
